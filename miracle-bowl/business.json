@@ -1,0 +1,224 @@
+{
+  "slug": "miracle-bowl",
+  "name": "Miracle Bowl",
+  "kind": "bowling",
+  "tagline": "Sixteen lanes of classic bowling on State Street",
+  "intro": "A neighborhood bowling center in Orem with 16 lanes, weeknight leagues and a snack bar serving pizza, burgers and soft serve. Bowl late Monday through Thursday and every game and shoe rental drops to $2.95.",
+  "officialSite": "https://miracle-bowl.com",
+  "phone": "801-225-6038",
+  "address": {
+    "street": "1585 South State Street",
+    "city": "Orem",
+    "state": "UT",
+    "zip": "84097"
+  },
+  "hours": [
+    {
+      "days": "Mon–Thu",
+      "time": "11am–11pm"
+    },
+    {
+      "days": "Fri–Sat",
+      "time": "11am–12am"
+    },
+    {
+      "days": "Sun",
+      "time": "Closed"
+    }
+  ],
+  "prices": [
+    {
+      "group": "Bowling (per game, per person)",
+      "items": [
+        {
+          "name": "Mon–Thu, open–5pm",
+          "price": "$4.25",
+          "note": "Kids/seniors $3.50"
+        },
+        {
+          "name": "Mon–Thu, 5pm–9pm",
+          "price": "$4.95"
+        },
+        {
+          "name": "Friday, open–5pm",
+          "price": "$4.50",
+          "note": "Kids/seniors $3.50"
+        },
+        {
+          "name": "Friday, 5pm–11pm",
+          "price": "$5.25"
+        },
+        {
+          "name": "Saturday, open–5pm",
+          "price": "$4.95",
+          "note": "Kids/seniors $4.50"
+        },
+        {
+          "name": "Saturday, 5pm–12am",
+          "price": "$5.25"
+        },
+        {
+          "name": "Holidays, all day",
+          "price": "$5.25"
+        }
+      ]
+    },
+    {
+      "group": "Shoes",
+      "items": [
+        {
+          "name": "Shoe rental",
+          "price": "$3.95",
+          "note": "all ages"
+        }
+      ]
+    },
+    {
+      "group": "$2.95 Night",
+      "items": [
+        {
+          "name": "Bowling, Mon–Thu 9pm–close",
+          "price": "$2.95",
+          "note": "per game; not valid on holidays or with coupons"
+        },
+        {
+          "name": "Shoe rental, Mon–Thu 9pm–close",
+          "price": "$2.95",
+          "note": "per pair"
+        }
+      ]
+    },
+    {
+      "group": "Leagues",
+      "items": [
+        {
+          "name": "League bowling",
+          "price": "about $20",
+          "note": "per week"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Open bowling",
+      "text": "Sixteen lanes open to walk-ins six days a week, with cheaper daytime games for kids and seniors."
+    },
+    {
+      "title": "$2.95 Night",
+      "text": "Monday through Thursday after 9pm, both games and shoe rental cost $2.95 each."
+    },
+    {
+      "title": "Leagues",
+      "text": "Tuesday City and Summer leagues, a Wednesday ladies' league and Thursday Mixed Masters and Summer leagues, around $20 a week."
+    },
+    {
+      "title": "Snack bar",
+      "text": "The cafe serves fresh pizza, burgers and fries, appetizers, Pepsi drinks and soft-serve ice cream from 11am."
+    },
+    {
+      "title": "Parties and groups",
+      "text": "Holiday parties and group outings are welcome; call ahead to check lane availability."
+    },
+    {
+      "title": "Honor scores",
+      "text": "The center recognizes high-score achievements such as 300 games and 800 series."
+    }
+  ],
+  "form": {
+    "heading": "Request lanes or a party",
+    "button": "Send request",
+    "fields": [
+      {
+        "name": "date",
+        "label": "Preferred date",
+        "type": "date"
+      },
+      {
+        "name": "time",
+        "label": "Preferred start time",
+        "type": "time"
+      },
+      {
+        "name": "guests",
+        "label": "How many bowlers?",
+        "type": "number"
+      },
+      {
+        "name": "occasion",
+        "label": "Occasion",
+        "type": "select",
+        "options": [
+          "Open bowling",
+          "Birthday party",
+          "Holiday / work party",
+          "Church or youth group",
+          "Team or league inquiry",
+          "Other"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Are you open on Sundays?",
+      "a": "No. The posted hours list Sunday as closed."
+    },
+    {
+      "q": "What is $2.95 Night?",
+      "a": "Monday through Thursday from 9pm to close, every game and every pair of rental shoes is $2.95. It does not apply on holidays and cannot be combined with coupons."
+    },
+    {
+      "q": "How much are shoes?",
+      "a": "Shoe rental is $3.95 for everyone, or $2.95 during $2.95 Night."
+    },
+    {
+      "q": "Is there food?",
+      "a": "Yes. The snack bar opens at 11am with pizza, burgers, fries, appetizers, drinks and soft serve, though it may close early if staffing is short."
+    },
+    {
+      "q": "Should I call ahead?",
+      "a": "During the holiday season, yes: the center suggests calling to confirm a lane is open. It may also close early on slow nights."
+    }
+  ],
+  "areas": [
+    "Orem",
+    "Provo",
+    "Lindon",
+    "Vineyard",
+    "Pleasant Grove"
+  ],
+  "theme": {
+    "accent": "#b3121f",
+    "accentInk": "#ffffff",
+    "ground": "#fbf7f0",
+    "ink": "#1c1a18"
+  },
+  "sources": [
+    {
+      "url": "https://miracle-bowl.com",
+      "checked": "2026-12-10",
+      "what": "name, address, phone, hours, lane count, cafe menu, leagues overview, holiday call-ahead note"
+    },
+    {
+      "url": "https://miracle-bowl.com/pricing.html",
+      "checked": "2026-12-10",
+      "what": "per-game prices by day/time, kids/senior prices, holiday price, shoe rental"
+    },
+    {
+      "url": "https://miracle-bowl.com/specials.html",
+      "checked": "2026-12-10",
+      "what": "$2.95 Night terms"
+    },
+    {
+      "url": "https://miracle-bowl.com/leagues.html",
+      "checked": "2026-12-10",
+      "what": "league names, days, weekly fee"
+    },
+    {
+      "url": "https://miracle-bowl.com/contact.html",
+      "checked": "2026-12-10",
+      "what": "phone and address confirmed"
+    }
+  ]
+}

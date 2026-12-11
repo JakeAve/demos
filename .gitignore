@@ -1,0 +1,11 @@
+.playwright-mcp/
+.playwright-profile/
+.impeccable/
+.worktrees/
+.claude/plans/
+.claude/settings.local.json
+.DS_Store
+node_modules/
+dist/
+CLAUDE.local.md
+*.local.json

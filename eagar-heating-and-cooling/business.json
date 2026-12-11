@@ -1,0 +1,212 @@
+{
+  "slug": "eagar-heating-and-cooling",
+  "name": "Eagar Heating and Cooling",
+  "kind": "hvac",
+  "tagline": "Family-run heating, cooling and fireplace pros",
+  "intro": "A father-and-son HVAC company serving Utah and Salt Lake counties for over 20 years. They repair and install furnaces, air conditioners and gas fireplaces, with free quotes and no work done without your OK.",
+  "officialSite": "https://www.eagarheating.com/",
+  "phone": "801-754-6320",
+  "address": {
+    "street": "261 S Vineyard Rd #203",
+    "city": "Orem",
+    "state": "UT",
+    "zip": "84058"
+  },
+  "hours": [
+    {
+      "days": "Mon–Fri",
+      "time": "8am–5pm"
+    },
+    {
+      "days": "Sat–Sun",
+      "time": "Closed"
+    }
+  ],
+  "services": [
+    {
+      "title": "Furnace repair & replacement",
+      "text": "Fixes failing furnaces, or installs a new unit and hauls the old one away when repair no longer makes sense."
+    },
+    {
+      "title": "AC repair & installation",
+      "text": "Repairs existing air conditioners or swaps an old unit for a current, efficient model."
+    },
+    {
+      "title": "Gas fireplaces",
+      "text": "Repair, servicing and installation of direct-vent fireplaces, inserts, freestanding stoves and outdoor patio units, with Napoleon as the go-to brand."
+    },
+    {
+      "title": "Air duct cleaning",
+      "text": "Cleans out the ductwork that carries heated and cooled air through the home."
+    },
+    {
+      "title": "Humidifiers & air quality",
+      "text": "Installs whole-home humidifiers and works on air purification equipment."
+    },
+    {
+      "title": "Basement heat runs",
+      "text": "Extends heating and cooling into finished basements and similar remodels."
+    },
+    {
+      "title": "Amana equipment",
+      "text": "Technicians specialize in installing Amana systems and also repair other major brands."
+    }
+  ],
+  "form": {
+    "heading": "Request a free estimate",
+    "button": "Send request",
+    "fields": [
+      {
+        "name": "service",
+        "label": "What do you need?",
+        "type": "select",
+        "options": [
+          "Furnace repair",
+          "Furnace replacement",
+          "AC repair",
+          "AC installation",
+          "Gas fireplace service or install",
+          "Air duct cleaning",
+          "Humidifier",
+          "Basement heat run",
+          "Other"
+        ]
+      },
+      {
+        "name": "systemAge",
+        "label": "Age of current system",
+        "type": "select",
+        "options": [
+          "Under 5 years",
+          "5–10 years",
+          "10–15 years",
+          "15+ years",
+          "Not sure / no system"
+        ]
+      },
+      {
+        "name": "preferredTime",
+        "label": "Preferred time",
+        "type": "select",
+        "options": [
+          "Weekday morning",
+          "Weekday afternoon",
+          "First available"
+        ]
+      },
+      {
+        "name": "date",
+        "label": "Preferred date",
+        "type": "date"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Are estimates free?",
+      "a": "Yes. They offer free quotes on heating, air conditioning and fireplace work."
+    },
+    {
+      "q": "Is installation work warrantied?",
+      "a": "New product installations come with a two-year labor warranty."
+    },
+    {
+      "q": "Are you licensed?",
+      "a": "They state they hold the certifications Utah requires to service and install heating and air conditioning equipment, and techs take continuing education each year."
+    },
+    {
+      "q": "Will you do work I didn't approve?",
+      "a": "No. They say no repair is made without your approval, fees are upfront, and there is no pressure to buy."
+    },
+    {
+      "q": "Do you do commercial jobs?",
+      "a": "Mostly residential, but commercial work is available on request."
+    }
+  ],
+  "rating": {
+    "value": 5,
+    "count": 476,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Eagar+Heating+and+Cooling+Orem+UT"
+  },
+  "areas": [
+    "Alpine",
+    "American Fork",
+    "Cedar Hills",
+    "Cottonwood Heights",
+    "Draper",
+    "Eagle Mountain",
+    "Elk Ridge",
+    "Herriman",
+    "Highland",
+    "Holladay",
+    "Lehi",
+    "Lindon",
+    "Mapleton",
+    "Midvale",
+    "Murray",
+    "Orem",
+    "Payson",
+    "Pleasant Grove",
+    "Provo",
+    "Riverton",
+    "Salem",
+    "Salt Lake City",
+    "Saratoga Springs",
+    "South Jordan",
+    "Spanish Fork",
+    "Springville",
+    "Vineyard",
+    "West Jordan",
+    "West Valley City",
+    "Woodland Hills"
+  ],
+  "theme": {
+    "accent": "#193394",
+    "accentInk": "#ffffff",
+    "ground": "#f7f8fb",
+    "ink": "#151a26"
+  },
+  "sources": [
+    {
+      "url": "https://www.google.com/maps/search/Eagar+Heating+and+Cooling+Orem+UT",
+      "checked": "2026-12-10",
+      "what": "name, address, phone, hours (Mon–Fri 8–5, Sat/Sun closed), rating 5.0 / 476"
+    },
+    {
+      "url": "https://www.eagarheating.com/",
+      "checked": "2026-12-10",
+      "what": "services, service-area cities, hours, site phone/address, brand color #193394 from page CSS"
+    },
+    {
+      "url": "https://www.eagarheating.com/about/",
+      "checked": "2026-12-10",
+      "what": "family history, Utah certifications, 2-year labor warranty, Amana specialty, no-pressure policy, commercial on request"
+    },
+    {
+      "url": "https://www.eagarheating.com/heating/",
+      "checked": "2026-12-10",
+      "what": "furnace repair/replacement, free quotes"
+    },
+    {
+      "url": "https://www.eagarheating.com/air-conditioning/",
+      "checked": "2026-12-10",
+      "what": "AC repair/installation, free quotes"
+    },
+    {
+      "url": "https://www.eagarheating.com/fireplaces/",
+      "checked": "2026-12-10",
+      "what": "gas fireplace types, Napoleon brand"
+    },
+    {
+      "url": "https://www.eagarheating.com/contact-us/",
+      "checked": "2026-12-10",
+      "what": "site phone, address, hours"
+    },
+    {
+      "url": "https://www.facebook.com/Eagar-Heating-and-Cooling-147601095308294/",
+      "checked": "2026-12-10",
+      "what": "page exists; no details readable without login"
+    }
+  ]
+}

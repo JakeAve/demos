@@ -1,0 +1,384 @@
+{
+  "slug": "lowes-xtreme-air",
+  "name": "Lowes Xtreme Airsports",
+  "kind": "trampoline",
+  "tagline": "Provo's place to flip, climb and fly",
+  "intro": "A big indoor trampoline gym in west Provo with euro tramps, a ninja course, foam pits and a separate area for little kids. Book a two-hour birthday party with pizza included.",
+  "officialSite": "https://lowesairsports.com/",
+  "phone": "801-374-5867",
+  "email": "contact@lowesairsports.com",
+  "address": {
+    "street": "1111 W 100 S",
+    "city": "Provo",
+    "state": "UT",
+    "zip": "84601"
+  },
+  "hours": [
+    {
+      "days": "Mon–Thu",
+      "time": "10am–9pm"
+    },
+    {
+      "days": "Fri–Sat",
+      "time": "10am–10:30pm"
+    },
+    {
+      "days": "Sun",
+      "time": "Closed"
+    }
+  ],
+  "prices": [
+    {
+      "group": "Main area jump time (ages 4+)",
+      "items": [
+        {
+          "name": "Weekday 90 min",
+          "price": "$18",
+          "note": "under 7 must be with an adult; plus tax"
+        },
+        {
+          "name": "Weekday all day",
+          "price": "$28",
+          "note": "plus tax"
+        },
+        {
+          "name": "Weekend 90 min",
+          "price": "$20",
+          "note": "plus tax"
+        },
+        {
+          "name": "Weekend all day",
+          "price": "$28",
+          "note": "plus tax"
+        },
+        {
+          "name": "Cheer floor & parkour area only",
+          "price": "Half price",
+          "note": "not valid on school holidays"
+        },
+        {
+          "name": "Grip jump socks",
+          "price": "$2.50",
+          "note": "grip socks required"
+        },
+        {
+          "name": "Spectators",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "group": "Kids area (ages 0–6)",
+      "items": [
+        {
+          "name": "Ages 0–2",
+          "price": "Free",
+          "note": "with a paying customer; parents play free in the kids area"
+        }
+      ]
+    },
+    {
+      "group": "Daily specials (not on holidays or school breaks)",
+      "items": [
+        {
+          "name": "Monday Family Jump",
+          "price": "25% off",
+          "note": "families of 2–10, all day"
+        },
+        {
+          "name": "Tuesday Savings Deal",
+          "price": "25% off",
+          "note": "any jump time"
+        },
+        {
+          "name": "Wednesday Group Jump",
+          "price": "20% off",
+          "note": "groups of 4+"
+        },
+        {
+          "name": "Thursday Time Upgrade",
+          "price": "Free +30 min",
+          "note": "all day"
+        },
+        {
+          "name": "Friday Sock Sale",
+          "price": "$1 off",
+          "note": "grip socks"
+        }
+      ]
+    },
+    {
+      "group": "Group rates (one transaction)",
+      "items": [
+        {
+          "name": "10–19 jumpers",
+          "price": "15% off"
+        },
+        {
+          "name": "20–29 jumpers",
+          "price": "20% off"
+        },
+        {
+          "name": "30–50 jumpers",
+          "price": "25% off"
+        }
+      ]
+    },
+    {
+      "group": "Birthday parties (2-hour slot, 10 jumpers)",
+      "items": [
+        {
+          "name": "Weekday party (Mon–Thu)",
+          "price": "$245",
+          "note": "$14 per extra jumper"
+        },
+        {
+          "name": "Weekend party (Fri–Sat)",
+          "price": "$275",
+          "note": "$16 per extra jumper"
+        },
+        {
+          "name": "Weekday kids area party (Mon–Thu)",
+          "price": "$130",
+          "note": "$8 per extra jumper"
+        },
+        {
+          "name": "Weekend kids area party (Fri–Sat)",
+          "price": "$150",
+          "note": "$8 per extra jumper"
+        },
+        {
+          "name": "Add a 2-liter soda",
+          "price": "$3"
+        },
+        {
+          "name": "Add a pizza",
+          "price": "$15"
+        }
+      ]
+    },
+    {
+      "group": "Memberships",
+      "items": [
+        {
+          "name": "Basic, recurring",
+          "price": "$35/mo",
+          "note": "2 hours daily, 3-month commitment"
+        },
+        {
+          "name": "Basic, 1 month",
+          "price": "$50",
+          "note": "2 hours daily, no auto-renew"
+        },
+        {
+          "name": "Pro, recurring",
+          "price": "$50/mo",
+          "note": "unlimited daily, 3-month commitment"
+        },
+        {
+          "name": "Pro, 1 month",
+          "price": "$65",
+          "note": "unlimited daily, no auto-renew"
+        },
+        {
+          "name": "Kids area, recurring",
+          "price": "$25/mo",
+          "note": "2 hours daily, 3-month commitment"
+        },
+        {
+          "name": "Kids area, 1 month",
+          "price": "$30",
+          "note": "2 hours daily, no auto-renew"
+        }
+      ]
+    },
+    {
+      "group": "Private events (Mon–Thu only, up to 100 jumpers)",
+      "items": [
+        {
+          "name": "2-hour facility rental",
+          "price": "$2,000",
+          "note": "$7–$9 per jumper past 100"
+        },
+        {
+          "name": "3-hour facility rental",
+          "price": "$2,500",
+          "note": "$12–$14 per jumper past 100"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Main area",
+      "text": "Euro tramps, a super tramp, airbags, foam pits, trapeze and slackline for jumpers 5 and up."
+    },
+    {
+      "title": "Ninja course & warped wall",
+      "text": "An obstacle course over a foam pit plus a warped wall; closed-toe shoes are recommended."
+    },
+    {
+      "title": "Dodgeball",
+      "text": "A dedicated trampoline dodgeball court."
+    },
+    {
+      "title": "Cheer floor & parkour",
+      "text": "Open floor and airtrack for tumbling and stunts, with a rock wall nearby."
+    },
+    {
+      "title": "Kids area",
+      "text": "A gated space for ages 0–6 with a trampoline court, jungle gym, slides, trapeze and foam pit."
+    },
+    {
+      "title": "Birthday parties",
+      "text": "Two-hour party slots in a party room or area, with pizza, paper goods and outside food allowed."
+    },
+    {
+      "title": "Assisted jump deal",
+      "text": "Jumpers who need hands-on help from a parent or aide get a free 90-minute pass; other guests with support needs get 50% off."
+    }
+  ],
+  "form": {
+    "heading": "Book a party",
+    "button": "Send request",
+    "fields": [
+      {
+        "name": "date",
+        "label": "Preferred date",
+        "type": "date"
+      },
+      {
+        "name": "time",
+        "label": "Preferred start time",
+        "type": "time"
+      },
+      {
+        "name": "jumpers",
+        "label": "Number of jumpers",
+        "type": "number"
+      },
+      {
+        "name": "package",
+        "label": "Package",
+        "type": "select",
+        "options": [
+          "Weekday party (Mon–Thu)",
+          "Weekend party (Fri–Sat)",
+          "Weekday kids area party (Mon–Thu)",
+          "Weekend kids area party (Fri–Sat)"
+        ]
+      },
+      {
+        "name": "childAge",
+        "label": "Birthday child's age",
+        "type": "number"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Do I need a waiver?",
+      "a": "Yes. Every jumper needs a waiver completed before jumping, and anyone under 18 needs it signed by a parent or legal guardian. It can be done online."
+    },
+    {
+      "q": "What should we wear?",
+      "a": "Gym clothes, no jeans. Grip socks are required and sell for $2.50 at the park."
+    },
+    {
+      "q": "Can we bring food?",
+      "a": "Outside food and drink are only allowed with a party package or a table rental."
+    },
+    {
+      "q": "What comes with a party?",
+      "a": "A two-hour slot for 10 jumpers, two large pizzas from Two Jacks, plates, cups, utensils, napkins, a tablecloth, water bottles, and a one-month membership for the birthday jumper."
+    },
+    {
+      "q": "Mixed ages at the party?",
+      "a": "Pick the package that fits most of your jumpers. Main area jumpers can be added to a kids area party, and kids area jumpers to a main area party, at the park's add-on rates."
+    },
+    {
+      "q": "Is there a discount for big groups?",
+      "a": "Yes. Groups of 10–50 on one transaction save 15–25%; above 50 guests, book a private event."
+    }
+  ],
+  "areas": [
+    "Provo",
+    "Orem",
+    "Springville",
+    "Lindon",
+    "American Fork"
+  ],
+  "theme": {
+    "accent": "#3BD94A",
+    "accentInk": "#000000",
+    "ground": "#FFFFFF",
+    "ink": "#111111"
+  },
+  "sources": [
+    {
+      "url": "https://lowesairsports.com/",
+      "checked": "2026-12-10",
+      "what": "name, phone, email, address, waiver, socks, dress code, food rule"
+    },
+    {
+      "url": "https://lowesairsports.com/pricing",
+      "checked": "2026-12-10",
+      "what": "jump prices, socks, spectators, cheer floor half price"
+    },
+    {
+      "url": "https://lowesairsports.com/hours",
+      "checked": "2026-12-10",
+      "what": "hours"
+    },
+    {
+      "url": "https://lowesairsports.com/specials",
+      "checked": "2026-12-10",
+      "what": "daily specials"
+    },
+    {
+      "url": "https://lowesairsports.com/group-rates-1",
+      "checked": "2026-12-10",
+      "what": "group rates"
+    },
+    {
+      "url": "https://lowesairsports.com/party-rooms",
+      "checked": "2026-12-10",
+      "what": "party prices, extra jumpers, inclusions"
+    },
+    {
+      "url": "https://lowesairsports.com/birthday-parties",
+      "checked": "2026-12-10",
+      "what": "party FAQ, add-ons, mixed-age rules"
+    },
+    {
+      "url": "https://lowesairsports.com/memberships",
+      "checked": "2026-12-10",
+      "what": "membership prices"
+    },
+    {
+      "url": "https://lowesairsports.com/private-events",
+      "checked": "2026-12-10",
+      "what": "private event rates, 801-374-JUMP phone"
+    },
+    {
+      "url": "https://lowesairsports.com/attractions",
+      "checked": "2026-12-10",
+      "what": "attractions and age limits"
+    },
+    {
+      "url": "https://lowesairsports.com/kids-area",
+      "checked": "2026-12-10",
+      "what": "kids area"
+    },
+    {
+      "url": "https://lowesairsports.com/assisted-jump-deal",
+      "checked": "2026-12-10",
+      "what": "assisted jump deal"
+    },
+    {
+      "url": "https://startpage.mapquest.com/us/utah/lowes-xtreme-air-sports-345608313",
+      "checked": "2026-12-10",
+      "what": "phone and hours cross-check"
+    }
+  ]
+}

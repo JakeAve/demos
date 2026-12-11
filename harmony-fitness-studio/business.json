@@ -1,0 +1,213 @@
+{
+  "slug": "harmony-fitness-studio",
+  "name": "Harmony Fitness Studio",
+  "kind": "gym",
+  "tagline": "Aerial, pole and dance fitness in Orem",
+  "intro": "An Orem studio for aerial arts, pole and dance-based workouts, from first-timers to seasoned aerialists. Classes run seven days a week, with month-to-month memberships and no sign-up fee.",
+  "officialSite": "https://www.harmonyfitnessstudio.com",
+  "address": {
+    "street": "1431 S State Street",
+    "city": "Orem",
+    "state": "UT",
+    "zip": "84097"
+  },
+  "prices": [
+    {
+      "group": "Drop-in & passes",
+      "items": [
+        {
+          "name": "Single class",
+          "price": "$25",
+          "note": "drop-in"
+        },
+        {
+          "name": "Five-class punch pass",
+          "price": "$115",
+          "note": "expires 30 days after purchase"
+        }
+      ]
+    },
+    {
+      "group": "Monthly memberships",
+      "items": [
+        {
+          "name": "4 classes / month",
+          "price": "$75/mo"
+        },
+        {
+          "name": "8 classes / month",
+          "price": "$120/mo"
+        },
+        {
+          "name": "12 classes / month",
+          "price": "$140/mo"
+        },
+        {
+          "name": "Unlimited classes",
+          "price": "$160/mo",
+          "note": "includes 24/7 VIP open gym, 1 guest pass/month, 20% off private parties"
+        },
+        {
+          "name": "VIP Access (open gym)",
+          "price": "$40/mo",
+          "note": "24-hour open gym access"
+        }
+      ]
+    },
+    {
+      "group": "Private events",
+      "items": [
+        {
+          "name": "Private party",
+          "price": "$200",
+          "note": "members get 20% off"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Pole",
+      "text": "Leveled pole classes from Pole 1.0 through Pole 3.0, plus spiral and flying pole and a pole-in-heels class."
+    },
+    {
+      "title": "Aerial",
+      "text": "Lyra, silks, sling/hammock and an intro-to-aerial class for beginners."
+    },
+    {
+      "title": "Dance",
+      "text": "Belly dance, chair dance, burlesque and K-pop sessions."
+    },
+    {
+      "title": "Bungee fitness",
+      "text": "Harness-supported bungee workouts that add bounce and lift to cardio."
+    },
+    {
+      "title": "Flexibility & strength",
+      "text": "Handstands, a dedicated flexibility class and glute-focused strength work."
+    },
+    {
+      "title": "Privates & parties",
+      "text": "Private lessons, couples and date-night sessions, parent-and-child lessons, and group celebrations."
+    },
+    {
+      "title": "24/7 open gym",
+      "text": "VIP and unlimited members can train on the equipment around the clock."
+    },
+    {
+      "title": "Recovery perks",
+      "text": "A complimentary massage chair and vibration plate are available at the studio."
+    }
+  ],
+  "form": {
+    "heading": "Book a free trial or studio tour",
+    "button": "Send request",
+    "fields": [
+      {
+        "name": "day",
+        "label": "Preferred day",
+        "type": "select",
+        "options": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ]
+      },
+      {
+        "name": "goal",
+        "label": "Your main goal",
+        "type": "select",
+        "options": [
+          "Build strength",
+          "Improve flexibility",
+          "Learn a new skill",
+          "Have fun / date night",
+          "Get back into fitness"
+        ]
+      },
+      {
+        "name": "interest",
+        "label": "Class interest",
+        "type": "select",
+        "options": [
+          "Pole",
+          "Lyra",
+          "Silks / sling",
+          "Bungee fitness",
+          "Dance (belly, chair, burlesque)",
+          "Handstands / flexibility",
+          "Not sure yet"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Do I need to book ahead?",
+      "a": "Yes. Reserve your spot online; booking closes 3 hours before class, but you can call or text to ask about last-minute openings."
+    },
+    {
+      "q": "Is there a contract or sign-up fee?",
+      "a": "No. Memberships renew monthly with no sign-up fee and can be cancelled anytime, though charges already made are non-refundable."
+    },
+    {
+      "q": "What is the cancellation policy?",
+      "a": "Cancel at least 3 hours before class to avoid a $10 no-show fee."
+    },
+    {
+      "q": "Can I bring a friend?",
+      "a": "Yes. Friends come free to the Friday 7pm class, and unlimited members also get one guest pass per month."
+    },
+    {
+      "q": "Is there an age minimum?",
+      "a": "Classes are for ages 14 and up; let the studio know if a participant is under 18."
+    },
+    {
+      "q": "When is the studio open?",
+      "a": "Classes run seven days a week, and VIP members get 24/7 open-gym access. Check the online calendar for class times."
+    },
+    {
+      "q": "Do prices include tax?",
+      "a": "No, listed prices are before Utah sales tax."
+    }
+  ],
+  "areas": [
+    "Orem",
+    "Provo",
+    "Lindon",
+    "Vineyard",
+    "American Fork"
+  ],
+  "theme": {
+    "accent": "#7B2D8E",
+    "accentInk": "#FFFFFF",
+    "ground": "#FBF7FC",
+    "ink": "#1E1424"
+  },
+  "sources": [
+    {
+      "url": "https://www.harmonyfitnessstudio.com",
+      "checked": "2026-12-10",
+      "what": "name, phone, address, prices, memberships, policies, class types, amenities, bring-a-friend offer"
+    },
+    {
+      "url": "https://www.harmonyfitnessstudio.com/contact",
+      "checked": "2026-12-10",
+      "what": "phone (call or text), address"
+    },
+    {
+      "url": "https://harmony.sites.zenplanner.com/calendar.cfm",
+      "checked": "2026-12-10",
+      "what": "current class names (week of Dec 6-12, 2026)"
+    },
+    {
+      "url": "https://lantern.llc/b/harmony-fitness-studio-orem",
+      "checked": "2026-12-10",
+      "what": "third-party directory confirming Orem address, phone; Google rating figure (not verified directly)"
+    }
+  ]
+}

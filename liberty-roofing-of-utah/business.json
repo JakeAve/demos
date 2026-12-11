@@ -1,0 +1,185 @@
+{
+  "slug": "liberty-roofing-of-utah",
+  "name": "Liberty Roofing of Utah",
+  "kind": "roofing",
+  "tagline": "Provo roofers, family-run for 40+ years",
+  "intro": "A family-owned Provo roofing company that repairs, replaces and installs residential and commercial roofs across Utah County and south Salt Lake County. Start with a free estimate and a straight answer on repair versus replacement.",
+  "officialSite": "https://libertyroofingutah.com/",
+  "phone": "801-377-7720",
+  "address": {
+    "street": "761 N 1890 W",
+    "city": "Provo",
+    "state": "UT",
+    "zip": "84601"
+  },
+  "services": [
+    {
+      "title": "Roof replacement",
+      "text": "Full tear-off and new roof systems for homes and businesses, including new-construction roofs."
+    },
+    {
+      "title": "Roof repair",
+      "text": "Targeted fixes for missing shingles, worn flashing and localized damage when a whole new roof is not needed."
+    },
+    {
+      "title": "Leak detection & repair",
+      "text": "Tracking leaks at valleys, vents, flashing and roof transitions, including tile roofs."
+    },
+    {
+      "title": "Inspections & maintenance",
+      "text": "Periodic checks of roof covering, flashing and drainage; documented inspections can help keep commercial roof warranties active."
+    },
+    {
+      "title": "Storm damage & insurance claims",
+      "text": "Inspecting and photographing damage and preparing a written scope and estimate for your claim; the insurer decides coverage."
+    },
+    {
+      "title": "Rain gutters",
+      "text": "Gutter and downspout installation and repair, including seamless gutters and gutter guards, in 30+ colors."
+    },
+    {
+      "title": "Ventilation & skylights",
+      "text": "Ridge vents, roof vents, attic fans, and skylight installs or leak fixes around skylight flashing."
+    },
+    {
+      "title": "Roof types",
+      "text": "Asphalt shingle, standing seam metal, TPO for flat and low-slope roofs, and cedar shake."
+    }
+  ],
+  "form": {
+    "heading": "Request a free roof inspection & estimate",
+    "button": "Request my free estimate",
+    "fields": [
+      {
+        "name": "service",
+        "label": "What do you need?",
+        "type": "select",
+        "options": [
+          "Roof repair",
+          "Leak repair",
+          "Roof replacement",
+          "Inspection / maintenance",
+          "Storm damage / insurance claim",
+          "Gutters",
+          "Ventilation or skylight",
+          "Commercial roof",
+          "Not sure yet"
+        ]
+      },
+      {
+        "name": "roofType",
+        "label": "Roof type",
+        "type": "select",
+        "options": [
+          "Asphalt shingle",
+          "Metal",
+          "Flat / low-slope (TPO)",
+          "Cedar shake",
+          "Tile",
+          "Not sure"
+        ]
+      },
+      {
+        "name": "propertyAddress",
+        "label": "Property address",
+        "type": "text"
+      },
+      {
+        "name": "activeLeak",
+        "label": "Is there an active leak?",
+        "type": "select",
+        "options": [
+          "Yes, it's leaking now",
+          "No",
+          "Not sure"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Are you licensed?",
+      "a": "Yes. Liberty Roofing, Inc. holds Utah S280 roofing contractor license #5382495-5501."
+    },
+    {
+      "q": "Are estimates free?",
+      "a": "Yes. The more detail you share about the property and the problem, the more useful the first look will be."
+    },
+    {
+      "q": "Where do you work?",
+      "a": "Provo, Orem, Lehi, American Fork, Spanish Fork and the rest of Utah County, plus Sandy and south Salt Lake County. Other Salt Lake and Davis County jobs are considered case by case."
+    },
+    {
+      "q": "Will insurance pay for my roof?",
+      "a": "It depends on your policy and the cause of damage. We can inspect, photograph and document the damage and write an estimate, but your insurer makes the coverage decision."
+    },
+    {
+      "q": "Do you do commercial roofs?",
+      "a": "Yes, including TPO and other low-slope membrane systems, commercial leak repairs and replacements."
+    }
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 76,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Liberty+Roofing+of+Utah+761+N+1890+W+Provo+UT"
+  },
+  "areas": [
+    "Provo",
+    "Orem",
+    "Lehi",
+    "American Fork",
+    "Spanish Fork",
+    "Sandy",
+    "Utah County",
+    "South Salt Lake County"
+  ],
+  "theme": {
+    "accent": "#bd2433",
+    "accentInk": "#ffffff",
+    "ground": "#faf8f5",
+    "ink": "#1c1f24"
+  },
+  "sources": [
+    {
+      "url": "https://libertyroofingutah.com/",
+      "checked": "2026-12-10",
+      "what": "name, phone, address, services, roof types, service area, license, 40+ years, family-owned, brand red"
+    },
+    {
+      "url": "https://libertyroofingutah.com/about-us/",
+      "checked": "2026-12-10",
+      "what": "40+ years, family-owned, S280 license #5382495-5501, Liberty Roofing, Inc."
+    },
+    {
+      "url": "https://libertyroofingutah.com/contact-us/",
+      "checked": "2026-12-10",
+      "what": "address, phone, free estimates"
+    },
+    {
+      "url": "https://libertyroofingutah.com/faq/",
+      "checked": "2026-12-10",
+      "what": "FAQ facts: licensing, free estimates, service area, residential and commercial"
+    },
+    {
+      "url": "https://libertyroofingutah.com/service/roof-inspection-and-maintenance-provo-sandy-utah/",
+      "checked": "2026-12-10",
+      "what": "inspection/maintenance service, commercial warranty note"
+    },
+    {
+      "url": "https://libertyroofingutah.com/service/rain-gutter-installation-repair-in-provo-sandy-utah/",
+      "checked": "2026-12-10",
+      "what": "gutter services, 30+ colors, emergency service mention"
+    },
+    {
+      "url": "https://libertyroofingutah.com/will-homeowners-insurance-pay-for-a-roof-replacement-in-provo-utah/",
+      "checked": "2026-12-10",
+      "what": "insurance claim documentation role"
+    },
+    {
+      "url": "https://www.google.com/maps/search/Liberty+Roofing+of+Utah+761+N+1890+W+Provo",
+      "checked": "2026-12-10",
+      "what": "rating 4.7 (76), phone and address match site"
+    }
+  ]
+}
