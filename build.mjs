@@ -13,7 +13,7 @@ export const KINDS = {
   trampoline: { order: ["prices", "visit", "services", "form", "faq"], font: "Lilita One", label: "Trampoline park", cta: "Book a party" },
   gym: { order: ["services", "prices", "visit", "form", "faq"], font: "Oswald", label: "Fitness studio", cta: "Try a class" },
   hvac: { order: ["services", "form", "areas", "faq", "visit"], font: "Archivo Black", label: "Heating & cooling", cta: "Get an estimate" },
-  roofing: { order: ["services", "form", "areas", "faq", "visit"], font: "Archivo Black", label: "Roofing", cta: "Free inspection" },
+  roofing: { order: ["services", "form", "areas", "faq", "visit"], font: "Archivo Black", label: "Roofing", cta: "Free estimate" },
 };
 
 const field = (f) => {
@@ -93,7 +93,7 @@ const sections = {
   </form>
   <div class="form-done" role="status" hidden>
     <h3>Request received (demo)</h3>
-    <p>This is a concept demo, so nothing was sent. On the live site, this request goes straight to ${esc(b.name)}'s inbox, with a text alert to the front desk.</p>
+    <p>This is a concept demo, so nothing was sent. On the live site, this request goes straight to the ${esc(b.name)} inbox.</p>
   </div>
 </div></section>`;
   },
@@ -139,7 +139,7 @@ export function render(b) {
 </head>
 <body class="kind-${b.kind}">
 <a class="skip" href="#main">Skip to content</a>
-<p class="demo-strip">Concept demo, not the official ${esc(b.name)} website.${b.officialSite ? ` <a href="${esc(b.officialSite)}" rel="noopener">Official site ↗</a>` : ""}</p>
+<p class="demo-strip">Concept demo, not the official ${esc(b.name)} website.${b.officialSite ? ` <a href="${esc(b.officialSite)}" rel="noopener noreferrer">Official site ↗</a>` : ""}</p>
 <header class="site-header"><div class="wrap bar">
   <a class="wordmark" href="./">${esc(b.name)}</a>
   ${b.phone ? `<a class="header-call" href="${telHref(b.phone)}">${esc(b.phone)}</a>` : `<a class="header-call" href="#book">${esc(k.cta)}</a>`}
@@ -158,7 +158,7 @@ ${order.map((s) => sections[s]?.(b) || "").filter(Boolean).join("\n")}
   <p class="wordmark">${esc(b.name)}</p>
   ${b.address ? `<p>${esc([b.address.street, b.address.city, [b.address.state, b.address.zip].filter(Boolean).join(" ")].filter(Boolean).join(", "))}</p>` : ""}
   ${b.phone ? `<p><a href="${telHref(b.phone)}">${esc(b.phone)}</a></p>` : ""}
-  <p class="fine">Concept demo prepared by Jake Avery. Details were gathered from public listings${b.sources?.[0]?.checked ? ` on ${esc(b.sources[0].checked)}` : ""} and may have changed. Confirm with ${esc(b.name)} before visiting.</p>
+  <p class="fine">Concept demo prepared by Jake Avery. Details were gathered from public listings${b.sources?.[0]?.checked ? ` on ${esc(b.sources[0].checked)}` : ""} and may have changed. Confirm with ${esc(b.name)} before relying on them.</p>
 </div></footer>
 <nav class="call-bar" aria-label="Quick actions">
   ${b.phone ? `<a href="${telHref(b.phone)}">Call</a>` : ""}<a href="#book">${esc(k.cta)}</a>

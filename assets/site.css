@@ -100,3 +100,5 @@ details p { margin: var(--space-3) 0 0; color: var(--color-text-muted); }
   .map iframe { height: 24rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+section[id] { scroll-margin-top: calc(var(--bar-h) + var(--space-5)); }
