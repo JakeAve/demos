@@ -1,0 +1,286 @@
+/* Add-on for rich.mjs. Self-contained: reads each template's own tokens via --r-* aliases. */
+.rich {
+  --r-surface: var(--color-surface, #fff);
+  --r-ink: var(--color-text, #111);
+  --r-muted: var(--color-text-muted, var(--color-muted, #555));
+  --r-accent: var(--color-accent, #b3121f);
+  --r-accent-ink: var(--color-accent-ink, #fff);
+  --r-accent-text: var(--color-accent-text, var(--r-accent));
+  --r-line: 1px solid color-mix(in srgb, var(--r-ink) 25%, transparent);
+  --r-radius: 0.75rem;
+  --r-shadow: none;
+  --r-head: var(--font-display, inherit);
+  padding: 2.5rem 0;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  color: var(--r-ink);
+}
+.t-pop .rich {
+  --r-line: 0.1875rem solid var(--r-ink);
+  --r-shadow: 0.3125rem 0.3125rem 0 var(--r-ink);
+  --r-radius: 0.875rem;
+}
+.t-ledger .rich {
+  --r-surface: var(--color-bg);
+  --r-radius: 0;
+  --r-line: 1px solid var(--color-rule);
+  --r-head: var(--font-display);
+}
+.t-ridgeline .rich {
+  --r-radius: 0.25rem;
+  --r-line: 1px solid var(--color-line);
+  --r-head: var(--font-display);
+}
+.rich-in {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.rich h2,
+.rich h3,
+.rich h4 {
+  font-family: var(--r-head);
+  line-height: 1.1;
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+}
+.rich h2 {
+  font-size: 2rem;
+}
+.rich h3 {
+  font-size: 1.4rem;
+}
+.rich-kicker {
+  margin: 0 0 0.25rem;
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--r-accent-text);
+  font-weight: 700;
+}
+.rich-lead,
+.rich-sub,
+.rich-fine,
+.rich-nojs {
+  color: var(--r-muted);
+  margin: 0 0 1rem;
+}
+.rich-fine {
+  font-size: 0.8125rem;
+  margin: 0.75rem 0 0;
+}
+.rich-tools {
+  display: grid;
+  gap: 1.25rem;
+}
+.rich-tools[hidden],
+.rich [hidden] {
+  display: none;
+}
+.rich-card {
+  background: var(--r-surface);
+  border: var(--r-line);
+  border-radius: var(--r-radius);
+  box-shadow: var(--r-shadow);
+  padding: 1.25rem;
+  min-width: 0;
+}
+.rich-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: 1fr 1fr;
+}
+.rich-wide {
+  grid-column: 1 / -1;
+}
+.rich-field label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+.rich input:not([type="radio"]),
+.rich select {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.625rem;
+  font: inherit;
+  color: var(--r-ink);
+  background: var(--r-surface);
+  border: var(--r-line);
+  border-radius: calc(var(--r-radius) / 2);
+}
+.rich :focus-visible {
+  outline: 3px solid var(--r-accent-text);
+  outline-offset: 2px;
+}
+.rich-est {
+  margin: 1rem 0 0;
+  padding: 0.75rem;
+  background: color-mix(in srgb, var(--r-accent) 12%, var(--r-surface));
+  border-radius: calc(var(--r-radius) / 2);
+  font-weight: 600;
+}
+.rich-error {
+  color: var(--color-danger, #b3261e);
+  font-weight: 600;
+  margin: 0.75rem 0 0;
+}
+.t-ridgeline .rich-error {
+  color: #ff9d8c;
+}
+.rich-btn {
+  margin-top: 1rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--r-accent-ink);
+  background: var(--r-accent);
+  border: var(--r-line);
+  border-radius: calc(var(--r-radius) / 1.5);
+  box-shadow: var(--r-shadow);
+}
+.rich-btn-alt {
+  color: var(--r-ink);
+  background: transparent;
+}
+.rich-pkgs {
+  border: 0;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: grid;
+  gap: 0.625rem;
+}
+.rich-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.rich-pkg {
+  position: relative;
+  display: flex;
+  gap: 0.625rem;
+  padding: 0.75rem;
+  border: var(--r-line);
+  border-radius: calc(var(--r-radius) / 1.5);
+  cursor: pointer;
+}
+.rich-pkg:has(input:checked) {
+  background: color-mix(in srgb, var(--r-accent) 14%, var(--r-surface));
+  outline: 2px solid var(--r-accent-text);
+}
+.rich-pkg input {
+  margin-top: 0.3rem;
+  accent-color: var(--r-accent);
+  flex: none;
+}
+.rich-pkg-body {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9375rem;
+}
+.rich-pkg ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--r-muted);
+}
+.rich-pkg em {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--r-accent-text);
+}
+.rich-done {
+  padding-top: 0.25rem;
+}
+.rich-done:focus {
+  outline: none;
+}
+.rich a,
+.rich-link {
+  color: var(--r-accent-text);
+  font-weight: 600;
+}
+.rich-find svg {
+  width: 100%;
+  height: auto;
+  border: var(--r-line);
+  border-radius: calc(var(--r-radius) / 2);
+  display: block;
+  margin-bottom: 0.75rem;
+}
+.m-land {
+  fill: color-mix(in srgb, var(--r-ink) 8%, var(--r-surface));
+}
+.m-road {
+  stroke: color-mix(in srgb, var(--r-ink) 35%, var(--r-surface));
+  stroke-width: 22;
+  fill: none;
+}
+.m-road2 {
+  stroke: color-mix(in srgb, var(--r-ink) 20%, var(--r-surface));
+  stroke-width: 12;
+  fill: none;
+}
+.m-label {
+  fill: var(--r-ink);
+  font:
+    700 13px system-ui,
+    sans-serif;
+}
+.m-pin {
+  fill: var(--r-accent);
+  stroke: var(--r-ink);
+  stroke-width: 2;
+}
+.m-pin circle {
+  fill: var(--r-accent-ink);
+}
+@media (min-width: 40rem) {
+  .rich-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .rich-wide {
+    grid-column: span 3;
+  }
+}
+@media (min-width: 60rem) {
+  .rich h2 {
+    font-size: 2.75rem;
+  }
+  .rich-tools {
+    grid-template-columns: 1.1fr 1fr 0.7fr;
+    align-items: start;
+  }
+}
+
+.rich-pkg label {
+  display: grid;
+}
+.rich-pkg label::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.rich-pkgs,
+.rich-tools {
+  grid-template-columns: minmax(0, 1fr);
+}
+.rich-pkg-body {
+  flex: 1;
+  min-width: 0;
+}
+@media (min-width: 60rem) {
+  .rich-tools {
+    grid-template-columns: 1.1fr 1fr 0.7fr;
+  }
+}
+.rich .rich-pkg input {
+  width: 1.25rem;
+  min-height: 0;
+  height: 1.25rem;
+  padding: 0;
+}

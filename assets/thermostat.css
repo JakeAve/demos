@@ -1,0 +1,934 @@
+/* "thermostat" template. Standalone and mobile first; breakpoints: 40rem (4-column bento), 60rem (desktop). */
+body.t-thermostat {
+  --color-bg: #ffffff;
+  --color-surface: #f1f6f6;
+  --color-text: #10292b;
+  --color-muted: #4e6466;
+  --color-accent: #0b7a75;
+  --color-accent-ink: #ffffff;
+  --color-warm: #ff8a3d;
+  --color-warm-text: #b5531a;
+  --color-warm-soft: #fff0e5;
+  --color-on-warm: #10292b;
+  --color-card: #ffffff;
+  --color-dark: #10292b;
+  --color-dark-text: #ffffff;
+  --color-dark-label: #9fd3cf;
+  --color-dark-muted: #b9cbcc;
+  --color-tick: #b9cbcc;
+  --color-track: #dce8e8;
+  --color-icon-tint: rgb(255 255 255 / 0.16);
+  --color-danger: #a3261b;
+
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-display: var(--font-sans);
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.0625rem;
+  --text-xl: 1.125rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-hero: 2.625rem;
+  --text-dial-mode: 15px; /* SVG user units: they scale with the dial */
+  --text-dial-temp: 72px;
+  --text-dial-place: 13px;
+  --weight-normal: 400;
+  --weight-medium: 600;
+  --weight-bold: 700;
+  --weight-heavy: 800;
+  --leading-tight: 1.08;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --tracking-tight: -0.035em;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 2rem;
+  --space-8: 2.5rem;
+  --space-9: 4.5rem;
+  --space-float: 7rem;
+
+  --radius-sm: 0.875rem;
+  --radius-md: 1.375rem;
+  --radius-lg: 1.75rem;
+  --radius-pill: 999px;
+  --border-width: 1px;
+  --focus-width: 3px;
+  --shadow-1: 0 8px 24px rgb(16 41 43 / 0.08);
+  --shadow-2: 0 10px 28px rgb(16 41 43 / 0.28);
+  --shadow-dial: drop-shadow(0 8px 18px rgb(16 41 43 / 0.1));
+
+  --size-tap: 2.75rem;
+  --size-button: 3.625rem;
+  --size-icon: 1.25rem;
+  --size-mark: 2.25rem;
+  --size-dial: 16.25rem;
+  --size-tile: 7rem;
+  --size-tile-big: 10.5rem;
+  --size-row: 11.25rem;
+  --size-photo: 13rem;
+  --size-map: 16rem;
+  --width-page: 75rem;
+  --width-narrow: 40rem;
+  --width-lead: 34ch;
+  --width-menu: 12rem;
+  --width-card: 16rem;
+  --z-float: 10;
+
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: var(--weight-normal) var(--text-base) / var(--leading-normal) var(--font-sans);
+}
+
+.t-thermostat *,
+.t-thermostat *::before,
+.t-thermostat *::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+.t-thermostat h1,
+.t-thermostat h2,
+.t-thermostat h3,
+.t-thermostat p,
+.t-thermostat ul,
+.t-thermostat dl,
+.t-thermostat dd {
+  margin: 0;
+  padding: 0;
+}
+.t-thermostat h1,
+.t-thermostat h2,
+.t-thermostat h3 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-heavy);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  text-wrap: balance;
+}
+.t-thermostat h1 {
+  font-size: var(--text-hero);
+}
+.t-thermostat h2 {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-4);
+}
+.t-thermostat a {
+  color: inherit;
+}
+.t-thermostat :focus-visible {
+  outline: var(--focus-width) solid var(--color-text);
+  outline-offset: var(--focus-width);
+}
+.t-thermostat .wrap {
+  max-width: var(--width-page);
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+.icon {
+  flex: none;
+  width: var(--size-icon);
+  height: var(--size-icon);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icon.star {
+  fill: var(--color-warm);
+  stroke: none;
+}
+
+.skip {
+  position: absolute;
+  left: -999rem;
+}
+.skip:focus {
+  left: var(--space-2);
+  top: var(--space-2);
+  z-index: var(--z-float);
+  background: var(--color-card);
+  padding: var(--space-3);
+}
+.demo-strip {
+  background: var(--color-dark);
+  color: var(--color-dark-text);
+  font-size: var(--text-xs);
+  text-align: center;
+}
+.t-thermostat .demo-strip {
+  padding: var(--space-2) var(--space-4);
+}
+.t-thermostat .demo-strip :focus-visible {
+  outline-color: var(--color-dark-text);
+}
+
+/* Header */
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--space-9);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+  min-height: var(--size-tap);
+  text-decoration: none;
+  font: var(--weight-heavy) var(--text-xl) / var(--leading-snug) var(--font-display);
+  letter-spacing: var(--tracking-tight);
+}
+.brand-mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--size-mark);
+  height: var(--size-mark);
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.call,
+.menu summary {
+  display: grid;
+  place-items: center;
+  width: var(--size-tap);
+  height: var(--size-tap);
+  border-radius: var(--radius-pill);
+}
+.t-thermostat .call {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+.call span,
+.nav-wide {
+  display: none;
+}
+.menu {
+  position: relative;
+}
+.menu summary {
+  background: var(--color-surface);
+  cursor: pointer;
+  list-style: none;
+}
+.menu summary::-webkit-details-marker {
+  display: none;
+}
+.menu nav {
+  position: absolute;
+  right: 0;
+  top: calc(100% + var(--space-2));
+  z-index: var(--z-float);
+  display: grid;
+  min-width: var(--width-menu);
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  background: var(--color-card);
+  box-shadow: var(--shadow-2);
+}
+.menu nav a {
+  display: flex;
+  align-items: center;
+  min-height: var(--size-tap);
+  padding: 0 var(--space-3);
+  text-decoration: none;
+  font-weight: var(--weight-medium);
+}
+
+/* Buttons */
+.t-thermostat .btn-book,
+.t-thermostat .pill,
+.t-thermostat .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  min-height: var(--size-button);
+  padding: 0 var(--space-6);
+  border: 0;
+  border-radius: var(--radius-pill);
+  font: var(--weight-bold) var(--text-lg) / var(--leading-snug) var(--font-sans);
+  text-decoration: none;
+  cursor: pointer;
+}
+.t-thermostat .btn-book,
+.t-thermostat .btn-primary {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+.t-thermostat .pill {
+  background: var(--color-surface);
+  box-shadow: var(--shadow-1);
+}
+.t-thermostat .header-book {
+  display: none;
+}
+.t-thermostat .float-book {
+  position: fixed;
+  right: var(--space-4);
+  bottom: var(--space-6);
+  z-index: var(--z-float);
+  box-shadow: var(--shadow-2);
+}
+
+/* Hero */
+.t-thermostat .hero-grid {
+  display: grid;
+  gap: var(--space-6);
+  padding-top: var(--space-3);
+}
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-accent);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+}
+.t-thermostat .badge {
+  padding: var(--space-1) var(--space-3);
+}
+.badge::before {
+  content: "";
+  width: var(--space-2);
+  height: var(--space-2);
+  border-radius: 50%;
+  background: var(--color-warm);
+}
+.lead {
+  max-width: var(--width-lead);
+  color: var(--color-muted);
+  font-size: var(--text-lg);
+}
+.hero-cta {
+  display: none;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.rating {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-tap);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  text-decoration: none;
+}
+.rating strong {
+  color: var(--color-text);
+  font-weight: var(--weight-heavy);
+}
+.rating-icon {
+  display: grid;
+  place-items: center;
+}
+.rating-word {
+  display: none;
+}
+
+/* Dial */
+.dial-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  max-width: var(--width-narrow);
+  justify-self: center;
+  padding: var(--space-5) var(--space-4) var(--space-6);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+.toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-1);
+  width: 100%;
+  padding: var(--space-1);
+  border-radius: var(--radius-pill);
+  background: var(--color-card);
+  box-shadow: var(--shadow-1);
+}
+.toggle button {
+  min-height: var(--size-tap);
+  padding: 0 var(--space-6);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--color-muted);
+  font: var(--weight-bold) var(--text-base) / 1 var(--font-sans);
+  cursor: pointer;
+}
+.toggle [data-mode="heat"][aria-pressed="true"] {
+  background: var(--color-warm);
+  color: var(--color-on-warm);
+}
+.toggle [data-mode="cool"][aria-pressed="true"] {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+.dial {
+  width: var(--size-dial);
+  max-width: 100%;
+  height: auto;
+  text-anchor: middle;
+}
+.dial-face {
+  fill: var(--color-card);
+  filter: var(--shadow-dial);
+}
+.dial-ticks {
+  stroke: var(--color-tick);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.dial-track,
+.dial-arc-a,
+.dial-arc-b {
+  fill: none;
+  stroke-width: 18;
+  stroke-linecap: round;
+}
+.dial-track {
+  stroke: var(--color-track);
+}
+.dial-arc-a {
+  stroke: var(--color-warm);
+}
+.dial-arc-b {
+  stroke: var(--color-accent);
+}
+[data-mode="cool"] .dial-arc-a {
+  stroke: var(--color-accent);
+}
+[data-mode="cool"] .dial-arc-b {
+  stroke: var(--color-warm);
+}
+.dial-knob {
+  fill: var(--color-card);
+  stroke: var(--color-text);
+  stroke-width: 4;
+}
+.dial-mode {
+  fill: var(--color-warm-text);
+  font-size: var(--text-dial-mode);
+  font-weight: var(--weight-bold);
+}
+.dial-mode.when-cool {
+  fill: var(--color-accent);
+}
+.dial-temp {
+  fill: var(--color-text);
+  font-size: var(--text-dial-temp);
+  font-weight: var(--weight-heavy);
+  letter-spacing: var(--tracking-tight);
+}
+.dial-place {
+  fill: var(--color-muted);
+  font-size: var(--text-dial-place);
+  font-weight: var(--weight-medium);
+}
+body.t-thermostat:not([data-mode="cool"]) .when-cool,
+body.t-thermostat[data-mode="cool"] .when-heat:not(.when-cool) {
+  display: none;
+}
+.dial-chips {
+  display: none;
+}
+
+/* Sections */
+.section {
+  padding: var(--space-8) 0 0;
+}
+.section-narrow .wrap {
+  max-width: var(--width-narrow);
+}
+.eyebrow {
+  color: var(--color-accent);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+}
+.t-thermostat .eyebrow {
+  margin-bottom: var(--space-1);
+}
+.t-thermostat .fine {
+  margin-top: var(--space-3);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+/* Bento */
+.bento {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 0;
+  min-height: var(--size-tile);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  overflow-wrap: break-word;
+}
+.m2 {
+  grid-column: span 2;
+}
+.t-thermostat .tile h3 {
+  font-size: var(--text-lg);
+  line-height: var(--leading-snug);
+  letter-spacing: normal;
+}
+.tile p {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+.tile-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--size-tap);
+  height: var(--size-tap);
+  border-radius: var(--radius-sm);
+}
+.tile-cool {
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--size-tile-big);
+  padding: var(--space-5);
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+.tile-cool .tile-icon {
+  background: var(--color-icon-tint);
+}
+.t-thermostat .tile-cool h3 {
+  font-size: var(--text-2xl);
+}
+.t-thermostat .tile-cool p {
+  color: var(--color-accent-ink);
+  font-size: var(--text-base);
+}
+.tile-warm {
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 0;
+  padding: var(--space-5);
+  background: var(--color-warm-soft);
+}
+.tile-warm .tile-icon {
+  background: var(--color-warm);
+  color: var(--color-on-warm);
+}
+.t-thermostat .tile-warm h3 {
+  font-size: var(--text-xl);
+}
+.tile-warm p {
+  font-size: var(--text-sm);
+}
+.tile-hours {
+  justify-content: space-between;
+  gap: var(--space-2);
+  background: var(--color-dark);
+  color: var(--color-dark-text);
+  font-size: var(--text-xs);
+}
+.t-thermostat .tile-hours h3 {
+  color: var(--color-dark-label);
+  font-size: var(--text-sm);
+}
+.tile-hours dl div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: var(--space-2);
+}
+.tile-hours dd {
+  font-weight: var(--weight-bold);
+}
+.tile-hours .closed {
+  color: var(--color-dark-muted);
+}
+.tile-hours .closed dd {
+  font-weight: var(--weight-normal);
+}
+.tile-photo {
+  height: var(--size-photo);
+  padding: 0;
+  overflow: hidden;
+}
+.tile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Emphasis, once the visitor has used the toggle. */
+[data-mode="heat"] .tile.for-heat {
+  outline: var(--focus-width) solid var(--color-warm);
+  outline-offset: var(--focus-width);
+}
+[data-mode="cool"] .tile.for-cool {
+  outline: var(--focus-width) solid var(--color-accent);
+  outline-offset: var(--focus-width);
+}
+
+/* Cards, chips, form, FAQ */
+.cards {
+  display: grid;
+  gap: var(--space-3);
+}
+.card {
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--color-card);
+  box-shadow: var(--shadow-1);
+}
+.t-thermostat .card h3 {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-xl);
+}
+.price-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-2) 0;
+}
+.price-list dd {
+  font-weight: var(--weight-heavy);
+  text-align: right;
+}
+.price-list small {
+  display: block;
+  color: var(--color-muted);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+}
+.chips li {
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+}
+.lead-form:not([hidden]) {
+  display: grid;
+  gap: var(--space-4);
+}
+.field {
+  display: grid;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+}
+.row2 {
+  display: grid;
+  gap: var(--space-4);
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: var(--size-tap);
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--color-muted);
+  border-radius: var(--radius-sm);
+  background: var(--color-card);
+  color: var(--color-text);
+  font: var(--weight-normal) var(--text-base) var(--font-sans);
+}
+.t-thermostat .hp {
+  position: absolute;
+  left: -999rem;
+}
+.form-error {
+  color: var(--color-danger);
+  font-weight: var(--weight-bold);
+}
+.qa {
+  margin-bottom: var(--space-2);
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+.qa summary {
+  min-height: var(--size-tap);
+  padding: var(--space-3) 0;
+  font-weight: var(--weight-bold);
+  cursor: pointer;
+}
+.t-thermostat .qa p {
+  padding-bottom: var(--space-4);
+  color: var(--color-muted);
+}
+.t-thermostat #visit p {
+  margin-bottom: var(--space-3);
+}
+.map {
+  width: 100%;
+  height: var(--size-map);
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+/* Footer: bottom padding keeps the floating pill off the last line. */
+.site-footer {
+  margin-top: var(--space-8);
+  padding: var(--space-7) 0 var(--space-float);
+  background: var(--color-surface);
+  font-size: var(--text-sm);
+}
+.footer-name {
+  font: var(--weight-heavy) var(--text-xl) var(--font-display);
+}
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-tap);
+}
+
+/* Tinted sections get their own bottom padding. */
+.section-tint {
+  margin-top: var(--space-8);
+  padding-bottom: var(--space-8);
+  background: var(--color-surface);
+}
+#services {
+  margin-top: 0;
+  padding-bottom: 0;
+  background: transparent;
+}
+
+@media (min-width: 40rem) {
+  .row2 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cards {
+    grid-template-columns: repeat(auto-fit, minmax(var(--width-card), 1fr));
+  }
+  .bento {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: minmax(var(--size-row), auto);
+    gap: var(--space-4);
+  }
+  .tile {
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+  }
+  .d1 {
+    grid-column: span 1;
+  }
+  .d2 {
+    grid-column: span 2;
+  }
+  .d3 {
+    grid-column: span 3;
+  }
+  .d4 {
+    grid-column: span 4;
+  }
+  .tile-cool {
+    grid-row: span 2;
+    padding: var(--space-7);
+  }
+  .tile-warm {
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .t-thermostat .tile-cool h3 {
+    font-size: var(--text-3xl);
+  }
+  .tile p,
+  .tile-hours {
+    font-size: var(--text-sm);
+  }
+  .tile-photo {
+    height: var(--size-map);
+    padding: 0;
+  }
+}
+
+@media (min-width: 60rem) {
+  body.t-thermostat {
+    --text-hero: 4.25rem;
+    --text-3xl: 2.75rem;
+    --text-lg: 1.125rem;
+    --size-dial: 21.25rem;
+    --size-mark: 2.5rem;
+  }
+  .t-thermostat .wrap {
+    padding: 0 var(--space-8);
+  }
+  .t-thermostat .section-narrow .wrap {
+    max-width: calc(var(--width-narrow) + 2 * var(--space-8));
+  }
+  .menu,
+  .t-thermostat .float-book {
+    display: none;
+  }
+  .nav-wide {
+    display: flex;
+    gap: var(--space-1);
+    padding: var(--space-1);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+  }
+  .nav-wide a {
+    display: flex;
+    align-items: center;
+    min-height: var(--size-tap);
+    padding: 0 var(--space-4);
+    border-radius: var(--radius-pill);
+    text-decoration: none;
+  }
+  .nav-wide a:hover {
+    background: var(--color-card);
+    box-shadow: var(--shadow-1);
+  }
+  .t-thermostat .call {
+    display: inline-flex;
+    gap: var(--space-2);
+    width: auto;
+    padding: 0 var(--space-4);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-bold);
+    text-decoration: none;
+  }
+  .call span {
+    display: inline;
+  }
+  .t-thermostat .header-book {
+    display: inline-flex;
+    min-height: var(--size-tap);
+    padding: 0 var(--space-5);
+    font-size: var(--text-sm);
+  }
+  .header-book .icon {
+    display: none;
+  }
+  .t-thermostat .hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-8);
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-9);
+  }
+  .hero-copy {
+    gap: var(--space-6);
+  }
+  .lead {
+    font-size: var(--text-xl);
+  }
+  .hero-cta {
+    display: flex;
+  }
+  .t-thermostat .rating {
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-5) var(--space-3) var(--space-3);
+    border-radius: var(--radius-md);
+    background: var(--color-card);
+    box-shadow: var(--shadow-1);
+  }
+  .rating strong {
+    display: block;
+    font-size: var(--text-xl);
+  }
+  .rating-word {
+    display: inline;
+  }
+  .rating-icon {
+    width: var(--size-tap);
+    height: var(--size-tap);
+    border-radius: var(--radius-sm);
+    background: var(--color-warm-soft);
+  }
+  .toggle {
+    width: auto;
+  }
+  .dial-card {
+    gap: var(--space-5);
+    padding: var(--space-7);
+  }
+  .dial-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2);
+    list-style: none;
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+  }
+  .dial-chips li {
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-pill);
+    background: var(--color-card);
+  }
+  .section {
+    padding-top: var(--space-9);
+  }
+  .section-tint {
+    margin-top: var(--space-9);
+    padding-bottom: var(--space-9);
+  }
+  #services {
+    margin-top: 0;
+    padding-bottom: var(--space-9);
+    background: var(--color-surface);
+  }
+  .t-thermostat h2 {
+    margin-bottom: var(--space-7);
+  }
+  #services .tile-plain {
+    background: var(--color-card);
+    box-shadow: var(--shadow-1);
+  }
+  .site-footer {
+    margin-top: var(--space-9);
+    padding-bottom: var(--space-7);
+  }
+}

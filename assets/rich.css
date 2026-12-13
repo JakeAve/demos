@@ -1,0 +1,174 @@
+/* Filterable class schedule (templates/rich.mjs). Colors come only from the page's own tokens
+   (--color-bg/text/accent), so it matches whichever template it sits in and stays readable. */
+body .rich {
+  --r-line: color-mix(in srgb, var(--color-text) 28%, var(--color-bg));
+  background: color-mix(in srgb, var(--color-text) 7%, var(--color-bg));
+  color: var(--color-text);
+  padding: 3rem 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  scroll-margin-top: 4rem;
+}
+body .rich [hidden] {
+  display: none !important;
+}
+body .rich .r-wrap {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+body .rich h2 {
+  font-family: var(--font-display, inherit);
+  font-size: clamp(1.75rem, 6vw, 2.75rem);
+  line-height: 1.1;
+  margin: 0 0 0.75rem;
+  color: var(--color-text);
+}
+body .rich .r-eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+body .rich .r-intro,
+body .rich .r-note,
+body .rich .r-count,
+body .rich .r-empty {
+  margin: 0 0 1rem;
+  max-width: 44rem;
+}
+body .rich .r-note,
+body .rich .r-count {
+  font-size: 0.9375rem;
+  opacity: 0.85;
+}
+body .rich .r-filters {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.25rem 0 0.75rem;
+}
+body .rich .r-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+body .rich .r-chips legend {
+  padding: 0;
+  margin: 0 0 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  float: left;
+  width: 100%;
+}
+body .rich .r-chips button {
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 2px solid var(--color-text);
+  border-radius: 0.5rem;
+  background: var(--color-bg);
+  color: var(--color-text);
+  cursor: pointer;
+}
+body .rich .r-chips button[aria-pressed="true"] {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+body .rich .r-chips button:focus-visible {
+  outline: 3px solid var(--color-text);
+  outline-offset: 2px;
+}
+body .rich .r-list {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+body .rich .r-row {
+  display: grid;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem;
+  background: var(--color-bg);
+  border: 1px solid var(--r-line);
+  border-radius: 0.5rem;
+}
+body .rich .r-name h3 {
+  font-size: 1.125rem;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--color-text);
+}
+body .rich .r-name p {
+  margin: 0.125rem 0 0;
+  font-size: 0.9375rem;
+  opacity: 0.85;
+}
+body .rich .r-when p {
+  margin: 0 0 0.25rem;
+  font-size: 0.9375rem;
+}
+body .rich .r-when strong {
+  display: inline-block;
+  min-width: 5.5rem;
+  margin-right: 0.25rem;
+}
+@media (min-width: 48rem) {
+  body .rich .r-row {
+    grid-template-columns: 1fr 1.4fr;
+    align-items: start;
+  }
+  body .rich .r-chips legend {
+    float: none;
+    width: auto;
+    margin: 0 0.5rem 0 0;
+    align-self: center;
+  }
+  body .rich .r-chips {
+    align-items: center;
+  }
+}
+/* per-template flavor */
+body.t-pop .rich .r-row,
+body.t-pop .rich .r-chips button {
+  border: 3px solid var(--color-text);
+  box-shadow: 0.25rem 0.25rem 0 var(--color-text);
+  border-radius: 0.75rem;
+}
+body.t-pop .rich .r-chips button[aria-pressed="true"] {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+body.t-encore .rich .r-chips button {
+  border-radius: 999px;
+}
+body.t-encore .rich .r-chips button[aria-pressed="true"] {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  border-color: var(--color-accent);
+}
+body.t-encore .rich .r-row {
+  border-radius: 1rem;
+}
+body.t-ledger .rich,
+body.t-ledger .rich .r-row,
+body.t-ledger .rich .r-chips button {
+  border-radius: 0;
+}
+body.t-ledger .rich {
+  background: var(--color-bg);
+  border-top: 2px solid var(--color-text);
+}
+body.t-ledger .rich .r-row {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--color-text);
+  padding: 1rem 0;
+}

@@ -1,0 +1,285 @@
+/* Shared by the jump widgets (see jump.mjs). A self-contained light panel so it reads on any template's ground;
+   only the accent comes from the page's tokens. */
+.jump {
+  --j-ink: #14161a;
+  --j-muted: #4a4f57;
+  --j-line: #c9ccd1;
+  --j-bg: #fff;
+  --j-soft: #f3f4f6;
+  background: var(--j-bg);
+  color: var(--j-ink);
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+  padding: 2.5rem 0;
+  border-block: 0.25rem solid var(--color-accent);
+}
+.jump-wrap {
+  width: min(100% - 2rem, 68rem);
+  margin-inline: auto;
+}
+.jump h2 {
+  font: 400 clamp(1.75rem, 6vw, 2.5rem)/1.1 var(--font-display, inherit);
+  margin: 0 0 0.5rem;
+  color: var(--j-ink);
+  text-transform: none;
+  letter-spacing: 0;
+}
+.jump h3 {
+  font: 700 1.25rem/1.2 var(--font-display, inherit);
+  margin: 0 0 0.75rem;
+  color: var(--j-ink);
+}
+.jump-demo {
+  display: inline-block;
+  margin: 0 0 1.25rem;
+  padding: 0.25rem 0.75rem;
+  background: var(--j-ink);
+  color: #fff;
+  border-radius: 99rem;
+  font-size: 0.875rem;
+}
+.jump-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 60rem) {
+  .jump-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+.jump-card,
+.jump-waiver {
+  background: var(--j-soft);
+  border: 1px solid var(--j-line);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  min-width: 0;
+}
+.jump-waiver {
+  margin-top: 1.25rem;
+}
+.jump fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 0.75rem;
+  min-width: 0;
+}
+.jump legend {
+  font-weight: 700;
+  padding: 0;
+  margin-bottom: 0.25rem;
+}
+.jump-opt {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  min-height: 2.75rem;
+  padding: 0.375rem 0;
+}
+.jump-opt input {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.25rem;
+  accent-color: var(--j-ink);
+  flex: none;
+}
+.jump-pkg span {
+  display: grid;
+}
+.jump-pkg small {
+  color: var(--j-muted);
+  font-size: 0.875rem;
+}
+.jump-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+.jump-f {
+  display: grid;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+  min-width: 0;
+}
+.jump-f label {
+  font-weight: 700;
+  font-size: 0.9375rem;
+}
+.jump input[type="date"],
+.jump input[type="time"],
+.jump input[type="number"] {
+  font: inherit;
+  min-height: 2.75rem;
+  padding: 0.25rem 0.625rem;
+  border: 2px solid var(--j-ink);
+  border-radius: 0.5rem;
+  background: #fff;
+  color: var(--j-ink);
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.jump-hint {
+  color: var(--j-muted);
+  font-size: 0.875rem;
+  margin: 0.25rem 0 0.75rem;
+}
+.jump-total {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  border: 2px solid var(--j-ink);
+  border-radius: 0.5rem;
+}
+.jump-total div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.125rem 0;
+}
+.jump-total dt,
+.jump-total dd {
+  margin: 0;
+}
+.jump-total div[hidden] {
+  display: none;
+}
+.jump-sum {
+  font-weight: 800;
+  font-size: 1.25rem;
+  border-top: 1px solid var(--j-line);
+  margin-top: 0.25rem;
+  padding-top: 0.375rem !important;
+}
+.jump-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  border: 2px solid var(--j-ink);
+  border-radius: 0.5rem;
+  font:
+    700 1rem/1.2 system-ui,
+    sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.jump-btn:hover {
+  filter: brightness(0.95);
+}
+.jump-btn:focus-visible,
+.jump input:focus-visible,
+.jump-link:focus-visible {
+  outline: 3px solid var(--j-ink);
+  outline-offset: 2px;
+}
+.jump-link {
+  color: var(--j-ink);
+  font-weight: 700;
+  margin-left: 0.75rem;
+}
+.jump-done {
+  margin: 0.75rem 0 0;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  border-left: 0.375rem solid var(--color-accent);
+  font-weight: 600;
+}
+.jump-done[hidden] {
+  display: none;
+}
+/* template flavours */
+.t-pop .jump {
+  border-block-width: 0.1875rem;
+  border-color: #17133d;
+}
+.t-pop .jump-card,
+.t-pop .jump-waiver {
+  border: 0.1875rem solid #17133d;
+  box-shadow: 0.3125rem 0.3125rem 0 #17133d;
+  border-radius: 0.875rem;
+  background: #fffbe8;
+}
+.t-ledger .jump {
+  border-block: 1px solid #0b0b0b;
+  padding-block: 4rem;
+}
+.t-ledger .jump-card,
+.t-ledger .jump-waiver,
+.t-ledger .jump-total,
+.t-ledger .jump input,
+.t-ledger .jump-btn,
+.t-ledger .jump-demo {
+  border-radius: 0;
+}
+.t-ledger .jump-card,
+.t-ledger .jump-waiver {
+  background: #fff;
+  border: 0;
+  border-top: 2px solid #0b0b0b;
+}
+.t-ledger .jump h2 {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  font-size: clamp(2.5rem, 9vw, 5rem);
+}
+.t-ridgeline .jump {
+  background: #ece8e1;
+  border-block: 1px solid #c47a4a;
+}
+.t-ridgeline .jump h2,
+.t-ridgeline .jump h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 600;
+}
+.t-ridgeline .jump-card,
+.t-ridgeline .jump-waiver {
+  background: #fbf9f5;
+  border-radius: 0.25rem;
+}
+/* templates restyle bare label/p/dl; pin the widget's own spacing */
+#jump .jump-opt {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin: 0;
+  padding: 0.25rem 0;
+  min-height: 2.75rem;
+  font: inherit;
+  line-height: 1.3;
+}
+#jump .jump-opt input {
+  margin: 0;
+}
+#jump .jump-hint {
+  margin: 0.25rem 0 0.75rem;
+  padding: 0;
+}
+#jump .jump-demo {
+  padding: 0.25rem 0.75rem;
+}
+#jump .jump-total {
+  padding: 0.75rem 1rem;
+}
+#jump .jump-total div {
+  padding: 0.125rem 0;
+  margin: 0;
+}
+#jump .jump-sum {
+  padding-top: 0.375rem;
+}
+#jump .jump-done {
+  padding: 0.75rem 1rem;
+}
+#jump .jump-btn {
+  margin-top: 0.25rem;
+}
+#jump fieldset,
+#jump .jump-f {
+  margin-bottom: 0.75rem;
+}
